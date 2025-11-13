@@ -1,0 +1,5 @@
+{
+  "name": "Math Agent Protocol",
+  "description": "A mathematics-based model context protocol for agentic AI. This tool allows users to define a mathematical context, configure model parameters, and interact with a Gemini-powered AI agent optimized for mathematical reasoning and problem-solving.",
+  "requestFramePermissions": []
+}
