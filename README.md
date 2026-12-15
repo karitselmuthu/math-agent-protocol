@@ -4,6 +4,7 @@
 </div>
 
 # Run and deploy your AI Studio app
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/math-agent-protocol?style=flat-square)](https://github.com/karitselmuthu/math-agent-protocol/languages)
 
 This contains everything you need to run your app locally.
 
